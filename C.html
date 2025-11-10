@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cristalix Ortiz Maldonado Course Project</title>
+  <style>
+    body {
+      font-family: 'Comfortaa', sans-serif;
+      background-color: #FFD1DC;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 40px;
+    }
+
+    header {
+      background-color: #FFD1DC;
+      color: black;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .blog-box1, .blog-box2 {
+      background-color: #FAC898;
+      border-radius: 10px;
+      padding: 20px;
+      max-width: 600px;
+      width: 90%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      font-size: 20px;
+      line-height: 1.6;
+      transition: transform 0.3s ease;
+    }
+
+    .blog-box1 h1, .blog-box2 h2 {
+      color: #333;
+      margin-top: 0;
+    }
+
+    footer {
+      background-color: #FAdf8f;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      text-align: center;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 20px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    img {
+      width: 50%;
+      height: auto;
+    }
+
+    .round {
+      border-radius: 50%;
+    }
+
+    #myInput {
+      background-image: url('/css/searchicon.png');
+      background-position: 10px 12px;
+      background-repeat: no-repeat;
+      width: 100%;
+      font-size: 16px;
+      padding: 10px 20px 14px 40px;
+      border: 1px solid #ddd;
+      margin-bottom: 12px;
+    }
+
+    #myUL li a {
+      border: 1px solid #ddd;
+      margin-top: -1px;
+      background-color: #f6f6f6;
+      padding: 12px;
+      text-decoration: none;
+      font-size: 18px;
+      color: black;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+<input type="text" id="myInput" onekeyup="myFunction()" placeholder=" Search for pages...">
+  <ul id="myUL">
+    <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteBooks.html">Books</a></li>
+    <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteMovies.html">Movies</a></li>
+    <li><a href="https://sotd.us/cristalixortizmaldonado1/DreamDestinations.html">Destinations</a></li>
+  </ul>
+
+  <img src="Drawing 8.png" alt="Logo" title="Logo" width="35" height="35">
+  <span id="image-container"></span>
+
+  <header>
+    <h1>C.Ortiz Maldonado Mobile App Development</h1> 
+    <nav>
+      <ul>
+        <li><a href="https://sotd.us/cristalixortizmaldonado1/C.html">Home</a></li>
+        <li><a href="https://sotd.us/cristalixortizmaldonado1/DreamDestinations.html">Dream Destinations</a></li>
+        <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteBooks.html">Favorite Books</a></li>
+        <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteMovies.html">Favorite Movies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="blog-box1">
+        <p>Hi my name is Cristalix! Welcome to my page! I am a Software Development Major here at Rasmussen, and I am excited to learn more!</p>
+      </div>
+      <br><br>
+      <div class="blog-box2">
+        <p>
+          This page is dedicated to the Course Project for my Mobile Application development class.<br>
+          This is week five of the class and our tasking was to implement themes from Theme Roller to our websites.
+		  I added three different themes to my pages. Dream Destinations, Favorite Books and Favorite Movies. 
+        </p>
+      </div>
+    </section>
+  </main>
+
+  
+  <script>
+    
+    const form = document.querySelector("form");
+    if (form) {
+      form.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const title = document.getElementById("bname").value;
+        const author = document.getElementById("aname").value;
+        const genre = document.getElementById("genre").value;
+        const movie = document.getElementById("movie").value;
+        const description = document.getElementById("subject").value;
+
+        const bookInfo = {
+          title: title,
+          author: author,
+          genre: genre,
+          movie: movie,
+          description: description
+        };
+
+        localStorage.setItem("favoriteBook", JSON.stringify(bookInfo));
+        alert("Book info saved!");
+        form.reset();
+      });
+    }
+
+    
+    window.addEventListener("load", function() {
+      const savedBook = localStorage.getItem("favoriteBook");
+      if (savedBook) {
+        const book = JSON.parse(savedBook);
+        const display = `
+          <h3>Saved Book:</h3>
+          <p><strong>Title:</strong> ${book.title}</p>
+          <p><strong>Author:</strong> ${book.author}</p>
+          <p><strong>Genre:</strong> ${book.genre}</p>
+          <p><strong>Movie:</strong> ${book.movie}</p>
+          <p><strong>Description:</strong> ${book.description}</p>
+        `;
+        const container = document.createElement("div");
+        container.innerHTML = display;
+        document.querySelector("main").appendChild(container);
+      }
+    });
+  </script>
+
+  <footer>
+    <p>&copy; C.OrtizMaldonado_CourseProject_Mobile_2025</p>
+  </footer>
+
+</body>
+</html>

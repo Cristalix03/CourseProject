@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Favorite Books</title>
+
+  
+  <link rel="stylesheet" href="course project/B.min.css">
+  <link rel="stylesheet" href="course project/jquery.mobile.icons.minB.css">
+
+ 
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css">
+
+ 
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+
+  <style>
+    body {
+      font-family: 'Comfortaa', Verdana, sans-serif;
+      background-color: #fdfd96;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #fbfbe2;
+      color: black;
+      padding: 30px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+      text-align: center;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    input[type=text], select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #bbb;
+      border-radius: 4px;
+      box-sizing: border-box;
+      margin-top: 6px;
+      margin-bottom: 16px;
+      resize: vertical;
+    }
+
+    input[type=submit] {
+      background-color: #ffedb5;
+      color: black;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    input[type=submit]:hover {
+      background-color: #f8df7a;
+    }
+
+    .container {
+      border-radius: 5px;
+      background-color: #ffedb5;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    .nav-links {
+      margin-bottom: 10px;
+    }
+
+    .nav-links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #333;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <div data-role="page" data-theme="b">
+    <div data-role="header">
+      <header>
+        <h1>Favorite Books</h1>
+
+        <div class="nav-links">
+          <a href="https://sotd.us/cristalixortizmaldonado1/C.html" class="previous">&laquo; Previous</a>
+          <a href="https://sotd.us/cristalixortizmaldonado1/DreamDestinations.html" class="next">Next &raquo;</a>
+        </div>
+
+        <nav>
+          <ul>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/C.html">Home</a></li>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteMovies.html">Favorite Movies</a></li>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/DreamDestinations.html">Dream Destinations</a></li>
+          </ul>
+        </nav>
+      </header>
+    </div>
+
+    <div role="main" class="ui-content">
+      <main>
+        <section>
+          <h2>Favorite Books</h2>
+          <p>Will have a list of my favorite books later in the project. Recommend me some of yours!</p>
+
+          <div class="container">
+            <form action="action_page.php" method="post">
+              <label for="bname">Title</label>
+              <input type="text" id="bname" name="title" placeholder="Book Title is...">
+
+              <label for="aname">Author</label>
+              <input type="text" id="aname" name="author" placeholder="Author is...">
+
+              <label for="genre">Genre</label>
+              <select id="genre" name="genre">
+                <option value="fiction">Fiction</option>
+                <option value="non-fiction">Non-fiction</option>
+                <option value="romance">Romance</option>
+                <option value="thriller">Thriller</option>
+                <option value="sci-fi">Sci-fi</option>
+              </select>
+
+              <label for="movie">Movie?</label>
+              <select id="movie" name="movie">
+                <option value="no">No</option>
+                <option value="yes">Yes</option>
+              </select>
+
+              <label for="subject">Description of Book</label>
+              <textarea id="subject" name="subject" placeholder="Description of Book..." style="height:200px"></textarea>
+
+              <input type="submit" value="Submit">
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div data-role="footer">
+      <h4>&copy; 2025 Cristalix Ortiz Maldonado</h4>
+    </div>
+  </div>
+</body>
+</html>

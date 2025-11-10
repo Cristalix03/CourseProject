@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>C.Ortiz Maldonado Lab</title>
+
+  
+  <link rel="stylesheet" href="course project/C.min.css">
+  <link rel="stylesheet" href="course project/jquery.mobile.icons.minB.css">
+
+  
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css">
+
+
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+  <style>
+    /* general page */
+    html, body {
+      box-sizing: border-box;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: 'Comfortaa', Verdana, sans-serif;
+      background-color: #fdfd96;
+    }
+
+    /* header */
+    header {
+      background-color: #fbfbe2;
+      color: black;
+      padding: 30px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      text-align: center;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    /* simple responsive columns using flexbox */
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .column {
+      flex: 0 0 200px; /* fixed-ish width per column */
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .column img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: 8px;
+      border-radius: 6px;
+    }
+
+    /* small screens */
+    @media (max-width: 480px) {
+      body { padding: 15px; }
+      .column { flex: 0 0 140px; }
+    }
+  </style>
+</head>
+<body>
+  
+  <div data-role="page" data-theme="c">
+
+    <div data-role="header">
+      <header>
+        <h1>Dream Destinations</h1>
+
+        <nav>
+          <ul>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/C.html">Home</a></li>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteBooks.html">Favorite Books</a></li>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteMovies.html">Favorite Movies</a></li>
+          </ul>
+        </nav>
+      </header>
+    </div>
+
+    <div role="main" class="ui-content">
+      <main>
+        <section>
+          <h2>Welcome to Dream Destinations</h2>
+          <p>These images not only are here as part of a column, but also double as links!</p>
+
+          <div class="row" aria-label="Destination images">
+            <div class="column">
+              <a href="https://www.fueledbywanderlust.com/day-trip-salem-ma/" target="_blank" rel="noopener">
+                <img src="MASS.webp" alt="Salem, Massachusetts" title="Massachusetts day trip">
+              </a>
+            </div>
+
+            <div class="column">
+              <a href="https://www.bontraveler.com/seoul-itinerary/" target="_blank" rel="noopener">
+                <img src="SouthKorea.jpg" alt="Seoul, South Korea" title="Seoul itinerary">
+              </a>
+            </div>
+
+            <div class="column">
+              <a href="https://www.kensingtontours.com/" target="_blank" rel="noopener">
+                <img src="JPN.webp" alt="Japan" title="Japan tours">
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div data-role="footer">
+      <h4>&copy; 2025 Cristalix Ortiz Maldonado</h4>
+    </div>
+
+  </div>
+</body>
+</html>

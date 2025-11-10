@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorite Movies</title>
+
+  <link rel="stylesheet" href="course project/A.min.css">
+  <link rel="stylesheet" href="course project/jquery.mobile.icons.minB.css">
+
+  
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css">
+
+  
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+
+  <style>
+    body {
+      font-family: 'Comfortaa', Verdana;
+      background-color: #fdfd96;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #fbfbe2;
+      color: black;
+      padding: 30px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+      text-align: center;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin-top: 20px;
+    }
+
+    nav ul li a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin-top: 30px;
+    }
+
+    ul {
+      background-color: #f5e389;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      list-style-type: none;
+    }
+
+    li {
+      margin: 10px 0;
+    }
+
+    button {
+      margin-left: 10px;
+      padding: 5px 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #f7e1ba;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <div data-role="page" data-theme="a">
+
+    <div data-role="header">
+      <header>
+        <h1>Favorite Movies</h1>
+        <nav>
+          <ul>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/C.html">Home</a></li>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/FavoriteBooks.html">Favorite Books</a></li>
+            <li><a href="https://sotd.us/cristalixortizmaldonado1/DreamDestinations.html">Dream Destinations</a></li>
+          </ul>
+        </nav>
+      </header>
+    </div>
+
+    <div role="main" class="ui-content">
+      <main>
+        <section>
+          <h2>Welcome to Favorite Movies</h2>
+          <p>Here are some of my favorite movies.</p>
+
+          <div class="container">
+            <ul id="item-list">
+              <li>The Hunger Games Trilogy <button data-item="The Hunger Games Trilogy">Am I your favorite?</button></li>
+              <li>The Conjuring <button data-item="The Conjuring">Am I your favorite?</button></li>
+              <li>Spirited Away <button data-item="Spirited Away">Am I your favorite?</button></li>
+            </ul>
+
+            <ul id="favorites-list">
+              <li>Do you like any of my Favorites?</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+      <script src="Storage.js"></script>
+    </div>
+
+    <div data-role="footer">
+      <h4>&copy; 2025 Cristalix Ortiz Maldonado</h4>
+    </div>
+
+  </div>
+</body>
+</html>
